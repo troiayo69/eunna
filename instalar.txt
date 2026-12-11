@@ -1,0 +1,35 @@
+py -m pip install -r requirements.txt
+
+
+
+
+
+
+py -m  pip install anthropic tzdata holidays
+
+py -m  pip install streamlit yfinance pandas numpy plotly
+py -m  pip install streamlit
+
+"C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m pip install pygame
+
+
+
+
+
+"C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m pip install anthropic tzdata holidays
+
+"C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m pip install matplotlib
+
+
+"C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m pip install psutil
+
+"C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m pip install wmi
+
+  -m pip install openhardwaremonitor
+  "C:\Users\Cesar\AppData\Local\Programs\Python\Python311\python.exe" -m  pip install requests
+
+
+
+
+Y PARA EJECUTAR EL PROGRAMA...………….
+py -m streamlit run app_trullas.py
